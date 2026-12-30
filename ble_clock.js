@@ -1,5 +1,5 @@
-// BLE clock - sets the clock of a Shelly from the time beacon that other Shellys send (firmware 2.0.0 or later. 
-// For a Shelly without internet. Does nothing while the clock gets network time.
+// BLE clock - sets the clock of a Shelly from the time beacon that other Shellys send (firmware 2.0.0 or later, or the
+// script plejd_cloud). For a Shelly without internet. Does nothing while the clock gets network time.
 // Beacon: manufacturer data 0x0BA9: 0d, then UTC as 4 bytes little-endian (then time zone and summer time, not used here:
 // the time zone comes from this Shelly's own settings).
 
